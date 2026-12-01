@@ -35,4 +35,4 @@ Studying Computer Science and looking for my next remote role in technical suppo
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/rhuan-kheviny-0a5450179)
+[Portfolio](https://rexg17.github.io/) · [LinkedIn](https://www.linkedin.com/in/rhuan-kheviny-0a5450179)
