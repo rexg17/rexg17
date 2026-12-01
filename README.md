@@ -4,7 +4,7 @@
 
 I work where **technical support meets software development**. I have done ERP/POS support, and I build tools that make that kind of work faster and clearer.
 
-**Based in Spain · Open to remote roles and project contracts across Europe**
+**Based in Spain · Open to remote roles and project contracts across Europe**<br>
 Portuguese · Spanish · English
 
 ## Selected work
